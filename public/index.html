@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Room Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="box">
+    <h2>Chat Room</h2>
+
+    <div id="joinArea">
+      <input id="nameInput" type="text" placeholder="Your name">
+      <input id="roomInput" type="text" placeholder="Room name">
+      <button id="joinBtn">Join Room</button>
+    </div>
+
+    <div id="chatArea" style="display: none;">
+      <p id="roomTitle"></p>
+
+      <div id="messages"></div>
+
+      <div class="sendArea">
+        <input id="messageInput" type="text" placeholder="Write message">
+        <button id="sendBtn">Send</button>
+        <button id="leaveBtn">Leave Room</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="client.js"></script>
+</body>
+</html>
